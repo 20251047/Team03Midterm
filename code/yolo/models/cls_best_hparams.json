@@ -1,0 +1,31 @@
+{
+  "hparams": {
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "imgsz": 320,
+    "dropout": 0.0,
+    "degrees": 0.0,
+    "hsv_s": 0.7
+  },
+  "cv": {
+    "mean": 0.970688,
+    "std": 0.014922131751194277,
+    "folds": [
+      0.94937,
+      0.98701,
+      0.95946,
+      0.97059,
+      0.98701
+    ],
+    "best_epochs": [
+      8,
+      21,
+      16,
+      9,
+      8
+    ],
+    "pruned": false,
+    "detail": {}
+  },
+  "final_epochs": 15
+}

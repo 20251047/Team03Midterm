@@ -1,0 +1,23 @@
+# AI 안경 탐지 시스템 - Anaconda 가상환경 (NVIDIA GPU 버전, 학습용)
+# NVIDIA 그래픽카드(RTX 등)가 있고 학습(train.py)까지 하는 경우에 사용
+# 그래픽 드라이버가 CUDA 13.0 이상을 지원해야 함 (nvidia-smi 로 확인)
+#
+#   conda env create -f env/environment-gpu.yml
+#   conda activate glasses
+name: glasses
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu130
+      - torch==2.14.1+cu130      # CUDA 13.0 GPU 버전
+      - torchvision==0.29.1+cu130
+      - ultralytics==8.4.216     # 모델 학습에 쓴 버전과 동일
+      - streamlit==1.67.0
+      - scikit-learn==1.9.1
+      - numpy==2.4.6
+      - pillow==13.0.0
+      - pyyaml==6.0.4
+      - ipykernel                # Jupyter 커널로 쓸 때
