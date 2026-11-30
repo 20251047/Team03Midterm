@@ -1,0 +1,23 @@
+# AI 안경 탐지 시스템 - Anaconda 가상환경 (CPU 버전)
+# GPU가 없는 컴퓨터, 또는 웹 GUI(app.py)로 판정만 하는 경우에 사용
+#
+#   conda env create -f env/environment.yml
+#   conda activate glasses
+#
+# NVIDIA GPU로 학습까지 하려면 environment-gpu.yml 사용
+name: glasses
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch==2.14.1            # PyPI 기본 = CPU 버전
+      - torchvision==0.29.1
+      - ultralytics==8.4.216     # 모델 학습에 쓴 버전과 동일
+      - streamlit==1.67.0
+      - scikit-learn==1.9.1
+      - numpy==2.4.6
+      - pillow==13.0.0
+      - pyyaml==6.0.4
+      - ipykernel                # Jupyter 커널로 쓸 때
